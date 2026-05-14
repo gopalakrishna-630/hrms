@@ -1,0 +1,38 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<?import javafx.scene.control.Button?>
+<?import javafx.scene.control.Label?>
+<?import javafx.scene.control.PasswordField?>
+<?import javafx.scene.control.TextField?>
+<?import javafx.scene.layout.HBox?>
+<?import javafx.scene.layout.VBox?>
+
+<HBox prefHeight="600.0" prefWidth="800.0" stylesheets="@../css/style.css" xmlns="http://javafx.com/javafx/17" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.hrms.controller.LoginController">
+    <!-- Left branding section -->
+    <VBox alignment="CENTER" prefWidth="350.0" style="-fx-background-color: #0f172a;" HBox.hgrow="ALWAYS">
+        <Label style="-fx-font-size: 80px;" text="🏢" />
+        <Label style="-fx-font-size: 32px; -fx-font-weight: 900; -fx-text-fill: white;" text="HRMS" />
+        <Label style="-fx-font-size: 16px; -fx-text-fill: #94a3b8; -fx-padding: 10 0 0 0;" text="Human Resource Management System" textAlignment="CENTER" wrapText="true" />
+    </VBox>
+
+    <!-- Right login section -->
+    <VBox alignment="CENTER" prefWidth="450.0" style="-fx-background-color: #f8fafc;">
+        <VBox alignment="CENTER" spacing="25.0" maxWidth="350.0" style="-fx-background-color: white; -fx-padding: 40px; -fx-background-radius: 12px; -fx-effect: dropshadow(three-pass-box, rgba(0,0,0,0.05), 15, 0, 0, 5);">
+            <VBox alignment="CENTER" spacing="5.0">
+                <Label style="-fx-font-size: 24px; -fx-font-weight: 800; -fx-text-fill: #1e293b;" text="Welcome Back" />
+                <Label style="-fx-font-size: 14px; -fx-text-fill: #64748b;" text="Please sign in to your account" />
+            </VBox>
+            
+            <VBox spacing="8.0" maxWidth="1.7976931348623157E308">
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #475569;" text="Username" />
+                <TextField fx:id="txtUsername" style="-fx-font-size: 15px; -fx-padding: 10px; -fx-background-radius: 6px; -fx-border-color: #cbd5e1; -fx-border-radius: 6px;" />
+            </VBox>
+            
+            <VBox spacing="8.0" maxWidth="1.7976931348623157E308">
+                <Label style="-fx-font-size: 13px; -fx-font-weight: bold; -fx-text-fill: #475569;" text="Password" />
+                <PasswordField fx:id="txtPassword" style="-fx-font-size: 15px; -fx-padding: 10px; -fx-background-radius: 6px; -fx-border-color: #cbd5e1; -fx-border-radius: 6px;" />
+            </VBox>
+            
+            <Button defaultButton="true" maxWidth="1.7976931348623157E308" mnemonicParsing="false" onAction="#handleLogin" style="-fx-background-color: #2563eb; -fx-text-fill: white; -fx-font-size: 15px; -fx-font-weight: bold; -fx-padding: 12px; -fx-background-radius: 6px; -fx-cursor: hand;" text="Sign In" />
+        </VBox>
+    </VBox>
+</HBox>
